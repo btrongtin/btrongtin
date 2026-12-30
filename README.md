@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Tin 👋</h1>
 
 <p align="center">
-  <img alt="Frontend Engineer · React + TypeScript" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=720&lines=Frontend+Engineer+%C2%B7+React+%2B+TypeScript;4%2B+years+building+B2B+web+apps;Real-time+UIs+%C2%B7+Data+viz+%C2%B7+Performance;Sole+frontend+engineer%2C+from+0+to+demo">
+  <img alt="Fullstack Engineer · React + TypeScript" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=720&lines=Fullstack+Engineer+%C2%B7+React+%2B+TypeScript;4%2B+years+building+B2B+web+apps;Real-time+UIs+%C2%B7+Data+viz+%C2%B7+Performance;Sole+frontend+engineer%2C+from+0+to+demo">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## 🧭 About
 
-I'm Bui Trong Tin, a Frontend Engineer with **4+ years** of building B2B web applications with **React and TypeScript**. I like the UIs where the data does the heavy lifting: long multi-step workflows, screens that update in real time, and dashboards that have to stay fast on large datasets. Most recently I was the **sole frontend engineer** on a lab-certification platform, from an empty repo to demo.
+I'm Bui Trong Tin, a Fullstack Engineer with **4+ years** of building B2B web applications with **React and TypeScript**. I like the UIs where the data does the heavy lifting: long multi-step workflows, screens that update in real time, and dashboards that have to stay fast on large datasets. Most recently I was the **sole frontend engineer** on a lab-certification platform, from an empty repo to demo.
 
 | | |
 |:---:|:---|
@@ -226,7 +226,7 @@ Browse a 10,000-product 3D asset catalog, turn each product 360°, and request r
 |:---:|:---|
 | 🤖 | **LLM features in real products**: working on AnGiDay, a restaurant finder that streams answers over SSE and uses tool calling to query real data |
 | ☁️ | **AWS serverless**: Lambda, DynamoDB, SQS and SNS with Node.js and TypeScript |
-| 🧱 | **Growing toward fullstack**: owning the API and the data model, not only the UI that consumes them |
+| 🧱 | **Going deeper on the backend**: owning the API and the data model, not only the UI that consumes them |
 
 <p align="center">
   <picture>
@@ -249,5 +249,5 @@ Browse a 10,000-product 3D asset catalog, turn each product 360°, and request r
 - 🗣️ **Languages**: Vietnamese (native) · English (TOEIC 880)
 
 <p align="center">
-  <em>Open to Mid/Senior Frontend roles, especially at product companies. Let's talk! ✨</em>
+  <em>Open to Mid/Senior Fullstack roles, especially at product companies. Let's talk! ✨</em>
 </p>
